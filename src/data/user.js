@@ -1,30 +1,27 @@
 const INFO = {
 	main: {
-		title: "Reactfolio by truethari",
-		name: "Tharindu N.",
-		email: "mail@tharindu.dev",
+		title: "Portfolio of Fadia Haris",
+		name: "Fadia Haris",
+		email: "fadiaharis@gmail.com",
 		logo: "../logo.png",
 	},
 
 	socials: {
-		twitter: "https://twitter.com/",
-		github: "https://github.com/",
-		linkedin: "https://linkedin.com/",
-		instagram: "https://instagram.com/",
-		stackoverflow: "https://stackoverflow.com/",
-		facebook: "https://facebook.com/",
+		github: "https://github.com/fadiaharis",
+		linkedin: "https://www.linkedin.com/in/fadia-haris-0301671a7/",
+		instagram: "https://instagram.com/fadia_haris",
 	},
 
 	homepage: {
-		title: "Full-stack web and mobile app developer, and amateur astronaut.",
+		title: "I am Fadia Haris, Full-stack web developer, and a passionate designer.",
 		description:
-			"I am a backend developer with expertise in Node.js. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies. I enjoy solving complex problems and learning new skills. I am passionate about creating high-quality code that follows best practices and industry standards. I am always looking for new challenges and opportunities to grow as a developer.",
+			"I am a software developer with expertise in Angular 2-18. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies. I enjoy solving complex problems and learning new skills. I am passionate about creating high-quality code that follows best practices and industry standards. I am always looking for new challenges and opportunities to grow as a developer.",
 	},
 
 	about: {
-		title: "I’m Tharindu N. I live in Sri Lanka, where I design the future.",
+		title: "👩‍💻 About Me",
 		description:
-			"I've worked on a variety of projects over the years and I'm proud of the progress I've made. Many of these projects are open-source and available for others to explore and contribute to. If you're interested in any of the projects I've worked on, please feel free to check out the code and suggest any improvements or enhancements you might have in mind. Collaborating with others is a great way to learn and grow, and I'm always open to new ideas and feedback.",
+			"I’m Fadia Haris, a passionate Full Stack Software Engineer with over 3 years of experience crafting high-performance, scalable, and user-centric web applications. I specialize in frontend development using Angular (2–18), React, and Next.js, and I bring strong backend integration skills with Java Spring Boot. I thrive in agile teams, contributing not only as a developer but also as a UI/UX collaborator and CI/CD enabler.",
 	},
 
 	articles: {
@@ -35,48 +32,35 @@ const INFO = {
 
 	projects: [
 		{
-			title: "Project 1",
+			title: "SHE GCEK Website",
 			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
+				"I was part of developing official website for SHE (Scheme for Her Empowerment) project, of government college of engineering, Kannur. The project was aimed at empowering women through technology. I was in the technical exe-com team for the year 2020-2022",
 			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
 			linkText: "View Project",
-			link: "https://github.com",
+			link: "https://shegcek.github.io/index.html",
 		},
 
 		{
-			title: "Project 2",
+			title: "Backroads Scheduler Web App",
 			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/python/python.png",
-			linkText: "View Project",
-			link: "https://github.com",
+				"Client: Backroads (USA) | Role: Frontend Developer | Stack: Angular 18, AG Grid, Syncfusion. Migrated a legacy VB6 application to Angular 18 with a modern, responsive UI. Built complex scheduling and calendar-based interfaces using Syncfusion and AG Grid. Implemented role-based access, route guards, and multilingual support. Integrated REST APIs using OpenAPI, with robust error handling and toast-based feedback.",
+			logo: "../Angular.png",
+			linkText: "Confidential",
 		},
 
 		{
-			title: "Project 3",
+			title: "Bayada Nurse Recruitment Platform",
 			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/html/html.png",
-			linkText: "View Project",
-			link: "https://github.com",
+				"Client: BAYADA Home Health Care (USA), Developed Angular 14 modules for nurse onboarding, credential validation, and compliance workflows. Integrated DevExpress, Quill editor, and custom validators to streamline user data capture. Worked closely with backend teams using Java Spring Boot for secure API integration.",
+			logo: "../Angular.png",
+			linkText: "Confidential",
 		},
-
 		{
-			title: "Project 4",
+			title: "Ezylink Financial Integration Platform",
 			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
-			linkText: "View Project",
-			link: "https://github.com",
-		},
-
-		{
-			title: "Project 5",
-			description:
-				"Lorem ipsum dolor sit amet. Et incidunt voluptatem ex tempore repellendus qui dicta nemo sit deleniti minima.",
-			logo: "https://cdn.jsdelivr.net/npm/programming-languages-logos/src/javascript/javascript.png",
-			linkText: "View Project",
-			link: "https://github.com",
+				"Client: ABCis (Australia), Created a React-based web app that facilitates seamless data sync between POS and accounting systems. Implemented dashboard views, notification modules, and custom config management. Worked closely with backend teams using Java Spring Boot for secure API integration.",
+			logo: "../React.png",
+			linkText: "Confidential",
 		},
 	],
 };

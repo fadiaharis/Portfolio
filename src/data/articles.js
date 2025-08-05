@@ -2,16 +2,10 @@ import React from "react";
 
 function article_1() {
 	return {
-		date: "7 May 2023",
-		title: "The Benefits of Cloud Computing",
+		date: "Jan 2024 – Present | Kochi, India",
+		title: "Software Engineer at Experion Technologies",
 		description:
-			"Cloud computing offers a range of benefits, including cost savings and increased flexibility. Find out why more businesses are turning to the cloud.",
-		keywords: [
-			"The Benefits of Cloud Computing",
-			"Tharindu",
-			"Tharindu N",
-			"Tharindu Nayanajith",
-		],
+			"Led the frontend migration of a legacy VB6 application to Angular 18 for Backroads (USA), building responsive scheduling interfaces using AG Grid and Syncfusion. Developed scalable modules and user flows for BAYADA's nurse recruitment platform (USA), improving performance by 30% and onboarding flow by 70%.Collaborated with cross-functional teams to integrate REST APIs and conduct unit testing using Jest with 100% code coverage.",
 		style: `
 				.article-content {
 					display: flex;
@@ -41,17 +35,11 @@ function article_1() {
 
 function article_2() {
 	return {
-		date: "7 May 2023",
-		title: "Artificial Intelligence in Healthcare",
+		date: "Sep 2022 – Jan 2024 | Kochi, India",
+		title: "Associate Software Engineer – Experion Technologies",
 		description:
-			"AI is transforming the healthcare industry, from improving patient outcomes to streamlining operations. Discover the latest applications of this game-changing technology.",
+			"Built dashboards, ticketing system, and configuration controls in the Ezylink Financial Integration platform for ABCis (Australia) using React and Java Spring Boot.Handled backend-frontend communication, implemented notifications and audit logs, and improved UX using PrimeNG and DevExpress components.",
 		style: ``,
-		keywords: [
-			"Artificial Intelligence in Healthcare",
-			"Tharindu",
-			"Tharindu N",
-			"Tharindu Nayanajith",
-		],
 		body: (
 			<React.Fragment>
 				<h1>Content of article 2</h1>
@@ -60,6 +48,21 @@ function article_2() {
 	};
 }
 
-const myArticles = [article_1, article_2];
+function article_3() {
+	return {
+		date: "Dec 2020 – Dec 2021 | Kannur, India",
+		title: "UI Designer – Deepflow Technologies",
+		description:
+			"Designed intuitive UI for the Farmer’s Assist app, offering personalized crop support and real-time agri-consultations for a government-backed project.",
+		style: ``,
+		body: (
+			<React.Fragment>
+				<h1>Content of article 3</h1>
+			</React.Fragment>
+		),
+	};
+}
+
+const myArticles = [article_1, article_2, article_3];
 
 export default myArticles;
